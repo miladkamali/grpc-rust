@@ -1,0 +1,17 @@
+[package]
+name = "rust-grpc"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tonic = "0.14.6"
+prost = "0.14.4"
+
+tokio = { version = "1.52.3", features = ["macros", "rt-multi-thread"] }
+tokio-stream = "0.1.18"
+tonic-prost = "0.14.6"
+rand = "0.10.2"
+[build-dependencies]
+tonic-prost-build = "0.14.6"
+
+
